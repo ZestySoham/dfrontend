@@ -3,7 +3,7 @@
  * Connects web frontend to Flask Backend endpoints
  */
 
-const API_BASE = '/api';
+const API_BASE = 'https://dbackend-1-rjhm.onrender.com/api';
 
 const ApiService = {
     /**
